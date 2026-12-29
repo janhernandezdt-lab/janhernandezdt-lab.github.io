@@ -81,6 +81,7 @@ section.block.tint{background:var(--soft)}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);padding:28px;display:grid;gap:12px;align-content:start}
 .card h3{font-size:21px;font-weight:700}
 .card p{color:var(--muted)}
+.card>.shot{box-shadow:none;border-radius:12px;margin-bottom:4px}
 .ico{width:46px;height:46px;border-radius:12px;background:var(--a-soft);color:var(--a);display:grid;place-items:center}
 .list{display:grid;gap:8px;font-size:16px;margin-top:4px}
 .list li{display:flex;gap:10px;align-items:flex-start}
@@ -185,8 +186,9 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 .cta-bar{display:none}
 @media (max-width:860px){.about{grid-template-columns:1fr;gap:26px}}
 @media (max-width:720px){
-  .cta-bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--rule);transition:transform .2s}
-  .cta-bar .btn{width:100%}
+  .cta-bar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--rule);transition:transform .2s}
+  .cta-bar .btn{flex:none;padding:13px 14px;font-size:15px;white-space:nowrap}
+  .cta-bar .btn.s{flex:1}
   .cta-bar.off{transform:translateY(110%)}
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
 }
@@ -303,6 +305,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
       </article>
       <div class="grid2">
         <article class="card" data-project="kingdom-peptides">
+          <div class="shot"><img src="img/kingdom-peptides.jpg" alt="Kingdom Peptides home page" data-es-alt="Página de inicio de Kingdom Peptides" width="1280" height="800" loading="lazy"></div>
           <span class="kind" data-es="Sitio para un cliente">Client website</span>
           <h3>Kingdom Peptides</h3>
           <p data-es="Rediseño completo para un cliente: nueva imagen, una página por producto, un formulario para pedir precio de varios productos a la vez y una sección de aprendizaje de 19 páginas con buscador.">A full redesign for a client: a new look, a page for each product, a form to request pricing on several products at once, and a 19-page learning section with search.</p>
@@ -310,6 +313,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
           <a class="go" href="https://kingdom-peptides.com" data-es="Visitar el sitio →">Visit the site →</a>
         </article>
         <article class="card" data-project="woofvio">
+          <div class="shot"><img src="img/woofvio.jpg" alt="Woofvio home page" data-es-alt="Página de inicio de Woofvio" width="1280" height="800" loading="lazy"></div>
           <span class="kind" data-es="Sitio de contenido">Content website</span>
           <h3>Woofvio</h3>
           <p data-es="Más de 1,300 páginas con respuestas rápidas para dueños de perros, en inglés y español, hechas para Google.">1,300+ pages of quick answers for dog owners, in English and Spanish, built for Google.</p>
@@ -317,6 +321,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
           <a class="go" href="https://www.woofvio.com" data-es="Visitar woofvio.com →">Visit woofvio.com →</a>
         </article>
         <article class="card" data-project="safe-paws">
+          <div class="shot"><img src="img/safe-paws.jpg" alt="Safe Paws home page" data-es-alt="Página de inicio de Safe Paws" width="1280" height="800" loading="lazy"></div>
           <span class="kind" data-es="Sitio de negocio local">Local business website</span>
           <h3>Safe Paws</h3>
           <p data-es="Botones de reserva que agendan directo en el calendario, más una cuenta para cada cliente.">Booking buttons that drop straight into the calendar, plus a login for every client.</p>
@@ -324,6 +329,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
           <a class="go" href="https://safepawsdogtraining.com" data-es="Visitar el sitio →">Visit the site →</a>
         </article>
         <article class="card" data-project="montgomery-county-land-services">
+          <div class="shot"><img src="img/montgomery-county-land-services.jpg" alt="Montgomery County Land Services home page" data-es-alt="Página de inicio de Montgomery County Land Services" width="1280" height="800" loading="lazy"></div>
           <span class="kind" data-es="Sitio de generación de clientes">Lead generation site</span>
           <h3>Montgomery County Land Services</h3>
           <p data-es="Un sitio de más de 30 páginas creado para aparecer en Google con desmonte de terrenos, excavación y demolición en el condado de Montgomery, TX. Cada servicio y cada ciudad tiene su propia página con información local sobre permisos y terrenos, y cada una termina con un formulario corto de cotización y botones para llamar o enviar una foto por mensaje.">A 30+ page site built to rank on Google for land clearing, excavation and demolition across Montgomery County, TX. Every service and every town has its own page with locally researched permit and land details, and each one ends in a short quote form plus call and text-a-photo buttons.</p>
@@ -515,7 +521,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
     </div>
   </section>
 </main>
-<div class="cta-bar" id="ctaBar" data-cta-bar><a class="btn s" href="#contact" data-es="Pide una cotización gratis">Get a free quote</a></div>
+<div class="cta-bar" id="ctaBar" data-cta-bar><a class="btn s" href="#contact" data-es="Cotización gratis">Free quote</a><a class="btn" href="tel:+13463208477" data-es="Llamar">Call</a><a class="btn" href="sms:+13463208477" data-es="Mensaje">Text</a></div>
 
 <footer class="foot">
   <div class="wrap">
@@ -536,7 +542,10 @@ section[id],div[id="top"]{scroll-margin-top:76px}
   var hOut=document.getElementById("hOut");
   var phs=[].slice.call(document.querySelectorAll("[data-es-ph]"));
   phs.forEach(function(n){n.setAttribute("data-en-ph",n.getAttribute("placeholder"))});
+  var alts=[].slice.call(document.querySelectorAll("[data-es-alt]"));
+  alts.forEach(function(n){n.setAttribute("data-en-alt",n.getAttribute("alt"))});
   function applyLang(){
+    alts.forEach(function(n){n.setAttribute("alt",es?n.getAttribute("data-es-alt"):n.getAttribute("data-en-alt"))});
     phs.forEach(function(n){n.setAttribute("placeholder",es?n.getAttribute("data-es-ph"):n.getAttribute("data-en-ph"))});
     nodes.forEach(function(n){
       if(n.hasAttribute("data-es-html")) n.innerHTML=es?n.getAttribute("data-es-html"):n.getAttribute("data-en-html");
