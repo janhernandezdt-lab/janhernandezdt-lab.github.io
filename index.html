@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://janhernandezdt-lab.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Jan Hernandez","url":"https://janhernandezdt-lab.github.io/","image":"https://janhernandezdt-lab.github.io/img/share.jpg","description":"Jan Hernandez builds websites, web apps and systems for businesses with purpose: booking, payments and the tools that run the business. See the work and hire him.","knowsLanguage":["en","es"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Jan Hernandez","url":"https://janhernandezdt-lab.github.io/","image":"https://janhernandezdt-lab.github.io/img/share.jpg","description":"Jan Hernandez builds websites, web apps and systems for businesses with purpose: booking, payments and the tools that run the business. See the work and hire him.","telephone":"+1-346-320-8477","knowsLanguage":["en","es"]}</script>
 <title>Jan Hernandez · Websites, booking and payment systems for small businesses</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
 <style>html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -166,6 +166,22 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 .next li::before{content:counter(n);grid-row:span 2;width:30px;height:30px;border-radius:50%;background:var(--a-soft);color:var(--a);display:grid;place-items:center;font:700 14px var(--display)}
 .next b{font-weight:600}
 .next span{color:var(--muted);font-size:16px}
+.plans{align-items:stretch}
+.plan{position:relative;grid-template-rows:auto auto auto auto 1fr auto auto}
+.plan.hot{border-color:var(--a);box-shadow:var(--shadow)}
+.plan .tag{position:absolute;top:-13px;left:24px;background:var(--a);color:var(--on-a);font-size:12.5px;font-weight:600;padding:4px 12px;border-radius:999px}
+.plan .price b{font-size:32px}
+.plan .fit{font-size:15.5px}
+.plan .fit b{color:var(--fg);font-weight:600}
+.plan .when{display:flex;gap:8px;align-items:center;font-size:14.5px;padding-top:12px;border-top:1px solid var(--rule)}
+.plan .when svg{flex:none;color:var(--a)}
+.plan .btn{width:100%}
+.every{margin-top:22px;background:var(--soft);border:1px solid var(--rule);border-radius:var(--radius);padding:22px 28px;display:grid;gap:12px}
+.every b{font:700 18px var(--display)}
+.every ul{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px;font-size:16px}
+.every li{display:flex;gap:10px;align-items:flex-start}
+.every svg{flex:none;margin-top:5px;color:var(--a)}
+@media (max-width:860px){.every ul{grid-template-columns:1fr}.every{padding:20px}.plans{gap:30px}}
 .cta-bar{display:none}
 @media (max-width:860px){.about{grid-template-columns:1fr;gap:26px}}
 @media (max-width:720px){
@@ -356,41 +372,67 @@ section[id],div[id="top"]{scroll-margin-top:76px}
   <section class="block" id="hire">
     <div class="wrap">
       <div class="head">
-        <h2 data-es="Elige por dónde empezar">Pick where to start</h2>
-        <p data-es="Rangos de precio claros. Tu cotización exacta es gratis y depende de lo que necesites.">Clear price ranges. Your exact quote is free and depends on what you need.</p>
+        <h2 data-es="Precios claros, sin sorpresas">Clear prices, no surprises</h2>
+        <p data-es="Elige por dónde empezar. Tu cotización exacta es gratis, es fija y la recibes antes de que empiece cualquier trabajo.">Pick where to start. Your exact quote is free, it's fixed, and you get it before any work begins.</p>
       </div>
-      <div class="grid3">
-        <div class="card">
+      <div class="grid3 plans">
+        <div class="card plan" data-plan>
           <span class="kind" data-es="Empezar">Starter</span>
           <h3 data-es="Un sitio para tu negocio">A website for your business</h3>
-          <p class="price" data-price><b>$300 – $1,000</b><span data-es="Inicio, servicios, sobre nosotros y contacto: alrededor de $500.">Home, services, about and contact: around $500.</span></p>
+          <p class="price" data-price><b>$200 – $800</b><span data-es="Páginas de inicio, servicios, sobre nosotros y contacto.">Home, services, about and contact pages.</span></p>
+          <p class="fit"><b data-es="Para ti si: ">Right for you if: </b><span data-es="necesitas un sitio profesional que la gente encuentre y en el que confíe.">you need a professional site that people can find and trust.</span></p>
           <ul class="list">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Tu propio diseño, no una plantilla">Your own design, not a template</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Pensado primero para el teléfono">Built for phones first</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Preparado para que Google lo encuentre">Set up so Google can find it</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="En inglés, español o ambos">English, Spanish or both</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Un formulario de contacto que te llega a ti">A contact form that reaches you</span></li>
           </ul>
+          <p class="when"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-es="La mayoría está en línea en dos a cinco días">Most are live in two to five days</span></p>
+          <a class="btn" href="#contact" data-pick="0" data-es="Cotizar mi sitio">Get my website quote</a>
         </div>
-        <div class="card" style="border-color:var(--a);box-shadow:var(--shadow)">
+        <div class="card plan hot" data-plan>
+          <span class="tag" data-es="Ideal para negocios de servicios">Best for service businesses</span>
           <span class="kind" data-es="Crecer">Growth</span>
           <h3 data-es="Sitio + reservas y pagos">Website + booking and payments</h3>
-          <p class="price" data-price><b>$1,000 – $3,000</b><span data-es="Con reservas en línea o tienda en línea.">With online booking or an online store.</span></p>
+          <p class="price" data-price><b>$800 – $2,500</b><span data-es="Con reservas en línea o tienda en línea.">With online booking or an online store.</span></p>
+          <p class="fit"><b data-es="Para ti si: ">Right for you if: </b><span data-es="quieres que tus clientes reserven y paguen sin llamarte.">you want customers to book and pay without calling you.</span></p>
           <ul class="list">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Todo lo del sitio básico">Everything in Starter</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Tus clientes reservan y pagan en tu sitio">Customers book and pay on your site</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Recordatorios automáticos">Automatic reminders</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Las reservas llegan a tu calendario">Bookings land in your calendar</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Facturas y pagos con tarjeta">Invoices and card payments</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Recordatorios automáticos por correo y mensaje">Automatic reminders by email and text</span></li>
           </ul>
+          <p class="when"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-es="Probado de principio a fin antes de publicar">Tested end to end before it goes live</span></p>
+          <a class="btn s" href="#contact" data-pick="1" data-es="Cotizar mi sitio con reservas">Get my booking site quote</a>
         </div>
-        <div class="card">
+        <div class="card plan" data-plan>
           <span class="kind" data-es="A medida">Custom</span>
           <h3 data-es="Un sistema a tu medida">A system made for you</h3>
-          <p class="price" data-price><b data-es="Desde $4,000">From $4,000</b><span data-es="Aplicaciones y sistemas a medida.">Apps and custom systems.</span></p>
+          <p class="price" data-price><b>$3,000 – $4,000</b><span data-es="Aplicaciones y sistemas a medida.">Apps and custom systems.</span></p>
+          <p class="fit"><b data-es="Para ti si: ">Right for you if: </b><span data-es="manejas el negocio con libretas, hojas de cálculo o cinco aplicaciones distintas.">you run the business on notebooks, spreadsheets or five different apps.</span></p>
           <ul class="list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Un solo lugar para clientes, agenda y cobros">One place for customers, schedule and payments</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Cuentas para clientes y paneles">Customer logins and dashboards</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Mensajes que se envían solos">Messages that send themselves</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Herramientas que te ahorran tiempo">Tools that save you time</span></li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Conectado con lo que ya usas">Connected to what you already use</span></li>
           </ul>
+          <p class="when"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-es="Normalmente de tres a seis semanas">Usually three to six weeks</span></p>
+          <a class="btn" href="#contact" data-pick="2" data-es="Cotizar mi sistema">Get my system quote</a>
         </div>
       </div>
+      <div class="every" data-every>
+        <b data-es="Todos los proyectos incluyen">Every project includes</b>
+        <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Una cotización fija antes de empezar">A fixed quote before any work starts</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Un borrador que funciona para revisar antes de publicar">A working draft to review before launch</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Tu dirección web, tu contenido y tu sitio son completamente tuyos">Your web address, content and site are fully yours</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-es="Te enseño a actualizarlo por tu cuenta">A walkthrough of how to update it yourself</span></li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:18px" data-es="¿No sabes cuál necesitas? Cuéntame de tu negocio, o llama o envía un mensaje al 346-320-8477, y te digo cuál te conviene, sin compromiso.">Not sure which one you need? Tell me about your business, or call or text 346-320-8477, and I'll tell you which fits, no obligation.</p>
     </div>
   </section>
 
@@ -425,7 +467,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
         <h2 data-es="Preguntas frecuentes">Questions people ask</h2>
       </div>
       <div class="faq" data-faq>
-        <details><summary data-es="¿Cuánto cuesta?">How much does it cost?</summary><p data-es="Los sitios web sencillos cuestan entre $300 y $1,000; uno con inicio, servicios, sobre nosotros y contacto ronda los $500. Los sitios con reservas en línea o tienda en línea cuestan entre $1,000 y $3,000. Las aplicaciones empiezan en $4,000. Recibes una cotización fija y gratis después de una llamada breve.">Simple websites are $300 to $1,000; one with a home, services, about and contact page is around $500. Websites with online booking or an online store are $1,000 to $3,000. Apps start at $4,000. You get a free, fixed quote after a short call.</p></details>
+        <details><summary data-es="¿Cuánto cuesta?">How much does it cost?</summary><p data-es="Los sitios web sencillos cuestan entre $200 y $800. Los sitios con reservas en línea o tienda en línea cuestan entre $800 y $2,500. Las aplicaciones y los sistemas a medida cuestan entre $3,000 y $4,000. Recibes una cotización fija y gratis después de una llamada breve.">Simple websites are $200 to $800. Websites with online booking or an online store are $800 to $2,500. Apps and custom systems are $3,000 to $4,000. You get a free, fixed quote after a short call.</p></details>
         <details><summary data-es="¿Cuánto tarda?">How long does it take?</summary><p data-es="Depende de lo que necesites. La mayoría de los sitios web están funcionando en dos a cinco días. Las aplicaciones y los sistemas a medida tardan más porque cada función se prueba antes de publicar, normalmente de tres a seis semanas.">It depends on what you need. Most websites are up and running in two to five days. Apps and custom systems take longer because every feature is tested before launch, usually three to six weeks.</p></details>
         <details><summary data-es="¿El sitio es mío?">Do I own my site?</summary><p data-es="Sí. La dirección web, el contenido y el sitio son tuyos. Si algún día cambias de proveedor, te los llevas contigo.">Yes. The web address, the content and the site are yours. If you ever move on, you take them with you.</p></details>
         <details><summary data-es="¿Puedes arreglar el sitio que ya tengo?">Can you fix the website I already have?</summary><p data-es="Sí, y el primer paso es gratis. Envíame tu sitio y te digo tres cosas que te están costando clientes. Después tú decides qué hacer.">Yes, and the first step is free. Send me your site and I'll tell you three things that are costing you customers. Then you decide what to do next.</p></details>
@@ -444,6 +486,8 @@ section[id],div[id="top"]{scroll-margin-top:76px}
           <li><b data-es="Recibes una cotización fija">You get a fixed quote</b><span data-es="y tú decides. Sin compromiso.">and you decide. No obligation.</span></li>
         </ol>
         <p style="margin-top:18px"><span class="muted" data-es="O escríbeme directo:">Or write to me directly:</span><br><a class="go" id="mailLink" href="mailto:janhernandezdt@gmail.com">janhernandezdt@gmail.com</a></p>
+        <p style="margin-top:14px" data-phone><span class="muted" data-es="O llama o envía un mensaje:">Or call or text:</span><br><a class="go" href="tel:+13463208477">346-320-8477</a></p>
+        <div class="btns" style="margin-top:12px"><a class="btn" href="tel:+13463208477" data-es="Llamar">Call</a><a class="btn" href="sms:+13463208477" data-es="Enviar mensaje">Text</a></div>
       </div>
       <form id="hireForm" novalidate>
         <div class="two">
@@ -475,7 +519,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 
 <footer class="foot">
   <div class="wrap">
-    <span>© 2026 Jan Hernandez</span>
+    <span>© 2026 Jan Hernandez · <a href="tel:+13463208477">346-320-8477</a></span>
     <span><a href="https://kingdom-peptides.com">Kingdom Peptides</a> · <a href="https://www.petklndr.com">PetKlndr</a> · <a href="https://www.woofvio.com">Woofvio</a> · <a href="https://safepawsdogtraining.com">Safe Paws</a> · <a href="https://montgomerycountylandservices.com">Montgomery County Land Services</a></span>
   </div>
 </footer>
@@ -529,6 +573,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
   }
   var cb=document.getElementById("ctaBar"),ct=document.getElementById("contact");
   if(cb&&ct&&"IntersectionObserver" in window){new IntersectionObserver(function(e){cb.classList.toggle("off",e[0].isIntersecting)},{threshold:.05}).observe(ct);}
+  [].forEach.call(document.querySelectorAll("[data-pick]"),function(a){a.addEventListener("click",function(){var n=document.getElementById("hNeed"); if(n){n.selectedIndex=+a.getAttribute("data-pick");}})});
   var rg=document.getElementById("reviewGo"); if(rg){rg.addEventListener("click",function(){var n=document.getElementById("hNeed"); if(n){n.selectedIndex=3;}});}
   document.getElementById("bkGo").addEventListener("click",function(){bk.hidden=true;done.hidden=false;showDone()});
 
